@@ -120,6 +120,12 @@ Pushing a version tag such as `v0.1.1` builds installers for every platform abov
 
 Fork the repository, create a branch, make sure the checks above pass, and open a pull request.
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 [MIT](LICENSE)
